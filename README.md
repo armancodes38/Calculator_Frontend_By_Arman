@@ -1,6 +1,6 @@
 # Calculator Project - By Arman
 
-# link : https://armancodes38.github.io/Calculator_Webpage_By_Arman/
+# link : https://armancodes38.github.io/Calculator_Frontend_By_Arman/
 
 A sleek and modern calculator web application with a dark gradient theme.
 
